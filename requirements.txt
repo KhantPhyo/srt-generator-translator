@@ -1,0 +1,8 @@
+whisperx
+openai
+srt
+tqdm
+python-dotenv
+huggingface_hub
+pyyaml
+torch
